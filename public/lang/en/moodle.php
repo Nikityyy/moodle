@@ -1682,6 +1682,7 @@ $string['personalprofile'] = 'Personal profile';
 $string['phone'] = 'Phone';
 $string['phone1'] = 'Phone';
 $string['phone2'] = 'Mobile phone';
+$string['favoritecolor'] = 'Favorite color';
 $string['phpinfo'] = 'PHP info';
 $string['picture'] = 'Picture';
 $string['pictureof'] = 'Picture of {$a}';

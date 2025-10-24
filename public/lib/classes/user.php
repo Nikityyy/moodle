@@ -1095,6 +1095,10 @@ class user {
                 return self::is_current_user($user) && has_capability('moodle/blog:view', context_system::instance());
             },
         ];
+        $preferences['favoritecolor'] = [
+            'type' => PARAM_TEXT,
+            'null' => NULL_ALLOWED,
+        ];
         $preferences['filemanager_recentviewmode'] = [
             'type' => PARAM_INT,
             'null' => NULL_NOT_ALLOWED,
